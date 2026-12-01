@@ -1,0 +1,23 @@
+[
+  {
+    "id": "demo-student-support",
+    "name": "Student Support Scheme (Demonstration)",
+    "description": "A sample scheme record used to demonstrate how PaperTrail AI explains requirements and prepares a checklist. This is not a real government scheme.",
+    "department": "Demonstration data",
+    "level": "Demonstration",
+    "category": "Education",
+    "location": "India (sample only)",
+    "beneficiaries": ["Students (sample audience only)"],
+    "eligibility": [
+      {"field": "is_student", "label": "Applicant is currently a student", "operator": "equals", "value": true, "explanation": "This sample condition demonstrates a student-status check."},
+      {"field": "annual_family_income", "label": "Annual family income is at or below ₹2,50,000", "operator": "less_than_or_equal", "value": 250000, "explanation": "This sample threshold is illustrative and is not a government rule."},
+      {"field": "state", "label": "Applicant has provided their state of residence", "operator": "provided", "value": null, "explanation": "This sample checks that a state has been entered; it does not establish residency eligibility."}
+    ],
+    "required_documents": ["Identity document", "Income certificate", "Educational certificate"],
+    "application_steps": ["Review the sample requirements.", "Gather the listed sample documents.", "Use this example to understand how a preparation checklist works."],
+    "official_url": null,
+    "sources": [],
+    "verification_status": "demonstration",
+    "last_verified": null
+  }
+]
